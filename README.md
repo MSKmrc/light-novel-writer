@@ -72,4 +72,4 @@ light-novel-writer/
 
 ## 许可
 
-MIT License（建议按需补充 LICENSE 文件）。
+MIT License（见仓库根目录 LICENSE 文件）
